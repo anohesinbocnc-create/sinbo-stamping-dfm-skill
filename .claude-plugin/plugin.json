@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-stamping-dfm",
+  "description": "Sinbo Precision metal stamping DFM skill: 12-point quick screen, ST-01..ST-14 rule book, sheet/die-life tables, zero-dependency calculator (hole, edge, bend, relief, form).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-stamping-dfm-skill",
+  "license": "MIT",
+  "keywords": ["metal-stamping", "blanking", "punching", "progressive-die", "dfm", "manufacturing"]
+}
